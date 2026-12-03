@@ -1,5 +1,7 @@
 #include "Libro.h"
 
+using namespace std;
+
 // Constructor vacio por defecto
 Libro::Libro() {
     codigo = 0;
@@ -8,7 +10,7 @@ Libro::Libro() {
 }
 
 // Constructor con todos los datos del libro
-Libro::Libro(int codigo, string titulo, string autor) {
+Libro::Libro(int codigo, const string& titulo, const string& autor) {
     this->codigo = codigo;
     this->titulo = titulo;
     this->autor = autor;
@@ -18,11 +20,11 @@ int Libro::getCodigo() const {
     return codigo;
 }
 
-string Libro::getTitulo() const {
+const string& Libro::getTitulo() const {
     return titulo;
 }
 
-string Libro::getAutor() const {
+const string& Libro::getAutor() const {
     return autor;
 }
 
@@ -30,11 +32,11 @@ void Libro::setCodigo(int codigo) {
     this->codigo = codigo;
 }
 
-void Libro::setTitulo(string titulo) {
+void Libro::setTitulo(const string& titulo) {
     this->titulo = titulo;
 }
 
-void Libro::setAutor(string autor) {
+void Libro::setAutor(const string& autor) {
     this->autor = autor;
 }
 

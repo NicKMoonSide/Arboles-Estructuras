@@ -4,28 +4,26 @@
 #include <iostream>
 #include <string>
 
-using namespace std;
-
 // Nivel 1: representa un libro con sus datos basicos
 class Libro {
 private:
     int codigo;
-    string titulo;
-    string autor;
+    std::string titulo;
+    std::string autor;
 
 public:
     Libro();
-    Libro(int codigo, string titulo, string autor);
+    Libro(int codigo, const std::string& titulo, const std::string& autor);
 
     // Getters de solo lectura
     int getCodigo() const;
-    string getTitulo() const;
-    string getAutor() const;
+    const std::string& getTitulo() const;
+    const std::string& getAutor() const;
 
     // Setters para modificar atributos
     void setCodigo(int codigo);
-    void setTitulo(string titulo);
-    void setAutor(string autor);
+    void setTitulo(const std::string& titulo);
+    void setAutor(const std::string& autor);
 
     void mostrar() const;
 };

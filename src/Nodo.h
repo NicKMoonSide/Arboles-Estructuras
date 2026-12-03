@@ -22,9 +22,9 @@ public:
     void setIzquierdo(Nodo* izq);
     void setDerecho(Nodo* der);
 
-    TipoDato getDato();
-    Nodo* getIzquierdo();
-    Nodo* getDerecho();
+    TipoDato getDato() const;
+    Nodo* getIzquierdo() const;
+    Nodo* getDerecho() const;
 };
 
 #endif

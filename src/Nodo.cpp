@@ -33,14 +33,14 @@ void Nodo::setDerecho(Nodo* der) {
     derecho = der;
 }
 
-TipoDato Nodo::getDato() {
+TipoDato Nodo::getDato() const {
     return dato;
 }
 
-Nodo* Nodo::getIzquierdo() {
+Nodo* Nodo::getIzquierdo() const {
     return izquierdo;
 }
 
-Nodo* Nodo::getDerecho() {
+Nodo* Nodo::getDerecho() const {
     return derecho;
 }
